@@ -34,7 +34,7 @@
 | Issue | Time spend (hrs) |
 |-------|------------------|
 | #26  | 9             |
-| #num  | 1-16             |
+| #28  | 4             |
 
 ## Joel
 | Issue | Time spend (hrs) |
