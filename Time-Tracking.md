@@ -43,11 +43,11 @@
 ## Joel
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
 |-------|-----------------------------------------------|-----------------|-------------|
-| #44   | Paradigmen und Metaphern der Anwendungsdomäne | 2.5             | 30.11.2020  |
-| #41   | Entwicklungsziele                             | 2.5             | 30.11.2020  |
+| #44   | Paradigmen und Metaphern der Anwendungsdomäne | 3               | 30.11.2020  |
+| #41   | Entwicklungsziele                             | 4               | 30.11.2020  |
 | #42   | Projektplan                                   | 7               | 30.11.2020  |
 | #26   | Stakeholderanalyse                            | 4               | 30.11.2020  |
-
+| #43   | Anwendungslogik                               | 3               | 30.11.2020  |
 ***
 
 # Audit 2
