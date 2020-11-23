@@ -39,12 +39,13 @@
 | #31   | Erfordernisanalyse                            | 2               | 30.11.2020  |
 | #32   | Anforderungenanalyse                          | 2               | 30.11.2020  |
 | #42   | Projektplan                                   | 1               | 30.11.2020  |
+| #41   | Entwicklungsziele                             | 4               | 30.11.2020  |
 
 ## Joel
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
 |-------|-----------------------------------------------|-----------------|-------------|
 | #44   | Paradigmen und Metaphern der Anwendungsdomäne | 3               | 30.11.2020  |
-| #41   | Entwicklungsziele                             | 4               | 30.11.2020  |
+| #41   | Entwicklungsziele                             | 10              | 30.11.2020  |
 | #42   | Projektplan                                   | 7               | 30.11.2020  |
 | #26   | Stakeholderanalyse                            | 4               | 30.11.2020  |
 | #43   | Anwendungslogik                               | 3               | 30.11.2020  |
