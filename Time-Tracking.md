@@ -1,29 +1,28 @@
 # Exposé Besprechung
 
 ## Derya
-| Issue | Time spend (hrs) |
-|-------|------------------|
-| #6  | 4             |
-| #7  | 6             |
-| #8  | 1             |
-| #9  | 3             |
-| #10  | 2             |
-| #11  | 4             |
-| #12 | 2             |
-| #13  | 2             |
+| Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
+|-------|-----------------------------------------------|-----------------|-------------|
+| #6    | Recherche zur Weitergabe von Kultur/Tradition | 4               | 16.11.2020  |
+| #7    | Domänenmodell überarbeiten                    | 6               | 16.11.2020  |
+| #8    | Exposé Korrektur lesen                        | 1               | 16.11.2020  |
+| #9    | Begriffdefinitionen                           | 3               | 16.11.2020  |
+| #10   | Visionformulierung                            | 2               | 16.11.2020  |
+| #11   | Identifizierung von Domänen                   | 4               | 16.11.2020  |
+| #12   | Problemraumbeschreibung                       | 2               | 16.11.2020  |
+| #13   | Relevanzformulierung                          | 2               | 16.11.2020  |
 
 ## Joel
-| Issue | Time spend (hrs) |
-|-------|------------------|
-| #6    | 10               |
-| #7    | 9                |
-| #8    | 0.5              |
-| #9    | 4                |
-| #10   | 3                |
-| #11   | 4                |
-| #12   | 2                |
-| #13   | 2                |
-
+| Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
+|-------|-----------------------------------------------|-----------------|-------------|
+| #6    | Recherche zur Weitergabe von Kultur/Tradition | 10              | 16.11.2020  |
+| #7    | Domänenmodell überarbeiten                    | 9               | 16.11.2020  |
+| #8    | Exposé Korrektur lesen                        | 0.5             | 16.11.2020  |
+| #9    | Begriffdefinitionen                           | 4               | 16.11.2020  |
+| #10   | Visionformulierung                            | 3               | 16.11.2020  |
+| #11   | Identifizierung von Domänen                   | 4               | 16.11.2020  |
+| #12   | Problemraumbeschreibung                       | 2               | 16.11.2020  |
+| #13   | Relevanzformulierung                          | 2               | 16.11.2020  |
 
 ***
 
@@ -31,22 +30,23 @@
 # Audit 1
 
 ## Derya
-| Issue | Time spend (hrs) |
-|-------|------------------|
-| #26  | 9             |
-| #28  | 4             |
-| #29  | 4             |
-| #30  | 3             |
-| #31  | 2             |
-| #32  | 2             |
-| #42  | 1             |
+| Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
+|-------|-----------------------------------------------|-----------------|-------------|
+| #26   | Stakeholderanalyse                            | 9               | 30.11.2020  |
+| #28   | User Profiles                                 | 4               | 30.11.2020  |
+| #29   | Problemszenarien                              | 4               | 30.11.2020  |
+| #30   | SWOT Analyse                                  | 3               | 30.11.2020  |
+| #31   | Erfordernisanalyse                            | 2               | 30.11.2020  |
+| #32   | Anforderungenanalyse                          | 2               | 30.11.2020  |
+| #42   | Projektplan                                   | 1               | 30.11.2020  |
 
 ## Joel
-| Issue | Time spend (hrs) |
-|-------|------------------|
-| #44   | 2.5                |
-| #41   | 2.5                |
-| #42   | 7                |
+| Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
+|-------|-----------------------------------------------|-----------------|-------------|
+| #44   | Paradigmen und Metaphern der Anwendungsdomäne | 2.5             | 30.11.2020  |
+| #41   | Entwicklungsziele                             | 2.5             | 30.11.2020  |
+| #42   | Projektplan                                   | 7               | 30.11.2020  |
+| #26   | Stakeholderanalyse                            | 4               | 30.11.2020  |
 
 ***
 
