@@ -9,8 +9,8 @@
 | #9    | Begriffdefinitionen                           | 3               | 16.11.2020  |
 | #10   | Visionformulierung                            | 2               | 16.11.2020  |
 | #11   | Identifizierung von Domänen                   | 4               | 16.11.2020  |
-| #12   | Problemraumbeschreibung                       | 2               | 16.11.2020  |
-| #13   | Relevanzformulierung                          | 2               | 16.11.2020  |
+| #12   | Problemraumbeschreibung                       | 3               | 16.11.2020  |
+| #13   | Relevanzformulierung                          | 3               | 16.11.2020  |
 
 ## Joel
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
@@ -39,7 +39,7 @@
 | #31   | Erfordernisanalyse                            | 2               | 30.11.2020  |
 | #32   | Anforderungenanalyse                          | 2               | 30.11.2020  |
 | #42   | Projektplan                                   | 3               | 30.11.2020  |
-| #41   | Entwicklungsziele                             | 4               | 30.11.2020  |
+| #41   | Entwicklungsziele                             | 7               | 30.11.2020  |
 
 ## Joel
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
