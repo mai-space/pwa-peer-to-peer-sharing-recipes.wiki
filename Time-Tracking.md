@@ -40,6 +40,7 @@
 | #32   | Anforderungenanalyse                          | 2               | 30.11.2020  |
 | #42   | Projektplan                                   | 3               | 30.11.2020  |
 | #41   | Entwicklungsziele                             | 9               | 30.11.2020  |
+| #43   | Anwendungslogik auswählen                     | 1               | 30.11.2020  |
 
 ## Joel
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
@@ -48,7 +49,7 @@
 | #41   | Entwicklungsziele                             | 15              | 30.11.2020  |
 | #42   | Projektplan                                   | 9               | 30.11.2020  |
 | #26   | Stakeholderanalyse                            | 6               | 30.11.2020  |
-| #43   | Anwendungslogik                               | 4               | 30.11.2020  |
+| #43   | Anwendungslogik auswählen                     | 5               | 30.11.2020  |
 | #30   | SWOT Analyse                                  | 5               | 30.11.2020  |
 ***
 
