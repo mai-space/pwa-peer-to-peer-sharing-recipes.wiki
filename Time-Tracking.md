@@ -49,6 +49,7 @@
 | #42   | Projektplan                                   | 9               | 30.11.2020  |
 | #26   | Stakeholderanalyse                            | 6               | 30.11.2020  |
 | #43   | Anwendungslogik                               | 4               | 30.11.2020  |
+| #30   | SWOT Analyse                                  | 3               | 30.11.2020  |
 ***
 
 # Audit 2
