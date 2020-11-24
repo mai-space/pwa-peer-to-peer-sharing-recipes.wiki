@@ -35,7 +35,7 @@
 | #26   | Stakeholderanalyse                            | 10               | 30.11.2020  |
 | #28   | User Profiles                                 | 4               | 30.11.2020  |
 | #29   | Problemszenarien                              | 4               | 30.11.2020  |
-| #30   | SWOT Analyse                                  | 3               | 30.11.2020  |
+| #30   | SWOT Analyse                                  | 5               | 30.11.2020  |
 | #31   | Erfordernisanalyse                            | 2               | 30.11.2020  |
 | #32   | Anforderungenanalyse                          | 2               | 30.11.2020  |
 | #42   | Projektplan                                   | 3               | 30.11.2020  |
@@ -49,7 +49,7 @@
 | #42   | Projektplan                                   | 9               | 30.11.2020  |
 | #26   | Stakeholderanalyse                            | 6               | 30.11.2020  |
 | #43   | Anwendungslogik                               | 4               | 30.11.2020  |
-| #30   | SWOT Analyse                                  | 3               | 30.11.2020  |
+| #30   | SWOT Analyse                                  | 5               | 30.11.2020  |
 ***
 
 # Audit 2
