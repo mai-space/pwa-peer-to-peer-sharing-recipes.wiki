@@ -47,7 +47,7 @@
 | #44   | Paradigmen und Metaphern der Anwendungsdomäne | 3               | 30.11.2020  |
 | #41   | Entwicklungsziele                             | 14              | 30.11.2020  |
 | #42   | Projektplan                                   | 9               | 30.11.2020  |
-| #26   | Stakeholderanalyse                            | 5               | 30.11.2020  |
+| #26   | Stakeholderanalyse                            | 6               | 30.11.2020  |
 | #43   | Anwendungslogik                               | 3               | 30.11.2020  |
 ***
 
