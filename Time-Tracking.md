@@ -33,7 +33,7 @@
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
 |-------|-----------------------------------------------|-----------------|-------------|
 | #26   | Stakeholderanalyse                            | 10               | 30.11.2020  |
-| #28   | User Profiles                                 | 4               | 30.11.2020  |
+| #28   | User Profiles                                 | 5               | 30.11.2020  |
 | #29   | Problemszenarien                              | 4               | 30.11.2020  |
 | #30   | SWOT Analyse                                  | 5               | 30.11.2020  |
 | #31   | Erfordernisanalyse                            | 3               | 30.11.2020  |
