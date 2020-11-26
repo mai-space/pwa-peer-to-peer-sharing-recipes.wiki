@@ -3,7 +3,7 @@
 ## Derya
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
 |-------|-----------------------------------------------|-----------------|-------------|
-| #6    | Recherche zur Weitergabe von Kultur/Tradition | 4               | 16.11.2020  |
+| #6    | Recherche zur Weitergabe von Kultur/Tradition | 5               | 16.11.2020  |
 | #7    | Domänenmodell überarbeiten                    | 6               | 16.11.2020  |
 | #8    | Exposé Korrektur lesen                        | 1               | 16.11.2020  |
 | #9    | Begriffdefinitionen                           | 3               | 16.11.2020  |
@@ -36,11 +36,11 @@
 | #28   | User Profiles                                 | 4               | 30.11.2020  |
 | #29   | Problemszenarien                              | 4               | 30.11.2020  |
 | #30   | SWOT Analyse                                  | 5               | 30.11.2020  |
-| #31   | Erfordernisanalyse                            | 2               | 30.11.2020  |
-| #32   | Anforderungenanalyse                          | 2               | 30.11.2020  |
+| #31   | Erfordernisanalyse                            | 3               | 30.11.2020  |
+| #32   | Anforderungenanalyse                          | 4               | 30.11.2020  |
 | #42   | Projektplan                                   | 3               | 30.11.2020  |
 | #41   | Entwicklungsziele                             | 9               | 30.11.2020  |
-| #43   | Anwendungslogik auswählen                     | 1               | 30.11.2020  |
+| #43   | Anwendungslogik auswählen                     | 2               | 30.11.2020  |
 
 ## Joel
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
