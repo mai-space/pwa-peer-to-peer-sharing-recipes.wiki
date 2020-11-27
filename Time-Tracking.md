@@ -47,12 +47,13 @@
 |-------|-----------------------------------------------|-----------------|-------------|
 | #44   | Paradigmen und Metaphern der Anwendungsdomäne | 4               | 30.11.2020  |
 | #41   | Entwicklungsziele                             | 15              | 30.11.2020  |
-| #42   | Projektplan                                   | 12               | 30.11.2020  |
+| #42   | Projektplan                                   | 12              | 30.11.2020  |
 | #26   | Stakeholderanalyse                            | 8               | 30.11.2020  |
 | #43   | Anwendungslogik auswählen                     | 8               | 30.11.2020  |
 | #30   | SWOT Analyse                                  | 5               | 30.11.2020  |
 | #31   | Erfordernisanalyse                            | 2               | 30.11.2020  |
-| #7    | Domänenmodell überarbeiten                    | 2               | 16.11.2020  |
+| #7    | Domänenmodell überarbeiten                    | 2               | 30.11.2020  |
+| #47   | Präsentation                                  | 2               | 29.11.2020  |
 ***
 
 # Audit 2
