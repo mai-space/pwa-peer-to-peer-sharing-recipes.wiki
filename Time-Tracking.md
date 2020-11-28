@@ -53,7 +53,7 @@
 | #30   | SWOT Analyse                                  | 5               | 30.11.2020  |
 | #31   | Erfordernisanalyse                            | 2               | 30.11.2020  |
 | #7    | Domänenmodell überarbeiten                    | 2               | 30.11.2020  |
-| #47   | Präsentation                                  | 2               | 29.11.2020  |
+| #47   | Präsentation                                  | 10              | 29.11.2020  |
 ***
 
 # Audit 2
