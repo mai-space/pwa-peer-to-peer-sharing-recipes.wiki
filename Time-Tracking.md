@@ -41,7 +41,7 @@
 | #42   | Projektplan                                   | 3               | 30.11.2020  |
 | #41   | Entwicklungsziele                             | 9               | 30.11.2020  |
 | #43   | Anwendungslogik auswählen                     | 2               | 30.11.2020  |
-| #47   |                     | 6               | 30.11.2020  |
+| #47   | Präsentation vorbereiten - (Audit 1)          | 8               | 30.11.2020  |
 
 ## Joel
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
@@ -54,7 +54,7 @@
 | #30   | SWOT Analyse                                  | 5               | 30.11.2020  |
 | #31   | Erfordernisanalyse                            | 2               | 30.11.2020  |
 | #7    | Domänenmodell überarbeiten                    | 2               | 30.11.2020  |
-| #47   | Präsentation                                  | 10              | 29.11.2020  |
+| #47   | Präsentation vorbereiten - (Audit 1)          | 10              | 29.11.2020  |
 ***
 
 # Audit 2
