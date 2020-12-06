@@ -60,18 +60,18 @@
 # Audit 2
 
 ## Derya
-| Issue | Time spend (hrs) |
-|-------|------------------|
-| #33   | 6                |
-| #34   | 4                |
+
+| Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
+|-------|-----------------------------------------------|-----------------|-------------|
+| #33   | (Conceptual Design) - Essential Use Cases     | 6               |             |
+| #34   | (Conceptual Design) - Concrete Use Cases      | 4               |             |
 
 ## Joel
-| Issue | Time spend (hrs) |
-|-------|------------------|
-| #51   | 6                |
-| #num  | 1-16             |
 
-
+| Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
+|-------|-----------------------------------------------|-----------------|-------------|
+| #51   | (Conceptual Design) - Essential Use Cases     | 6               |             |
+| #num  |                                               |                 |             |
 ***
 
 # Audit 3
