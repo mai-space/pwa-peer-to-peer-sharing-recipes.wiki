@@ -62,8 +62,8 @@
 ## Derya
 | Issue | Time spend (hrs) |
 |-------|------------------|
-| #33   | 3                |
-| #num  | 1-16             |
+| #33   | 6                |
+| #34   | 4                |
 
 ## Joel
 | Issue | Time spend (hrs) |
