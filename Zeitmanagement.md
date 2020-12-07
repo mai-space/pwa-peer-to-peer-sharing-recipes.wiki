@@ -70,7 +70,7 @@
 
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
 |-------|-----------------------------------------------|-----------------|-------------|
-| #51   | (Conceptual Design) - Essential Use Cases     | 6               | 14.12.2020  |
+| #51   | (Conceptual Design) - Essential Use Cases     | 7               | 14.12.2020  |
 | #46   | (WebDevelopment) - Anwendungslogik PoC        | 6               | 14.12.2020  |
 | #41   | Entwicklungsziele                             | 3               | 14.12.2020  |
 ***
