@@ -1,11 +1,12 @@
 EPWS2020CobanMai </br></br>
+
 [![forthebadge](https://forthebadge.com/images/badges/makes-people-smile.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/for-you.svg)](https://forthebadge.com) </br>
 # Traditions- und Kultur Sharing am Beispiel: </br>  Generationsübergreifendes Kochen
 
 ## Was ist unser Problemraum?
 ### Domänenmodell des Problemraums
 
-![Domänenmodell Version 7](Artefakte/Domänenmodell/WS2020_CobanMai_Domänenmodell_v7.png)
+![Domänenmodell Version 7](https://raw.githubusercontent.com/Inf166/EPWS2020CobanMai/main/Artefakte/Dom%C3%A4nenmodell/WS2020_CobanMai_Dom%C3%A4nenmodell_v7.png?token=AJFD3IEYTKXXD7FSJPVOMIS73DDIQ)
 
 ### Problemraum
 Viele traditionelle oder familiäre Rezepte fallen zurzeit immer weiter in Vergessenheit. 
