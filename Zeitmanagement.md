@@ -63,8 +63,8 @@
 
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
 |-------|-----------------------------------------------|-----------------|-------------|
-| #33   | (Conceptual Design) - Essential Use Cases     | 6               |             |
-| #34   | (Conceptual Design) - Concrete Use Cases      | 4               |             |
+| #33   | (Conceptual Design) - Essential Use Cases     | 8               |             |
+| #34   | (Conceptual Design) - Concrete Use Cases      | 6               |             |
 
 ## Joel
 
