@@ -72,7 +72,7 @@
 |-------|-----------------------------------------------|-----------------|-------------|
 | #51   | (Conceptual Design) - Essential Use Cases     | 7               | 14.12.2020  |
 | #46   | (WebDevelopment) - Anwendungslogik PoC        | 6               | 14.12.2020  |
-| #41   | Entwicklungsziele                             | 3               | 14.12.2020  |
+| #41   | Entwicklungsziele                             | 5               | 14.12.2020  |
 ***
 
 # Audit 3
