@@ -65,6 +65,7 @@
 |-------|-----------------------------------------------|-----------------|-------------|
 | #33   | (Conceptual Design) - Essential Use Cases     | 8               |             |
 | #34   | (Conceptual Design) - Concrete Use Cases      | 6               |             |
+| #54   | (Domain Analysis) - User Profiles - Iteration | 3               |             |
 
 ## Joel
 
