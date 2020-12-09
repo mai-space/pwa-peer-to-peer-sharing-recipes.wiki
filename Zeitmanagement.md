@@ -70,7 +70,9 @@
 
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
 |-------|-----------------------------------------------|-----------------|-------------|
-| #51   | (Conceptual Design) - Essential Use Cases     | 7               | 14.12.2020  |
+| #51   | (WebDevelopment) - Alleinstellungsmerkmale    | 2               | 14.12.2020  |
+| #33   | (Conceptual Design) - Essential Use Cases     | 5               | 14.12.2020  |
+| #34   | (Conceptual Design) - Concrete Use Cases      | 1               | 14.12.2020  |
 | #46   | (WebDevelopment) - Anwendungslogik PoC        | 6               | 14.12.2020  |
 | #41   | Entwicklungsziele                             | 5               | 14.12.2020  |
 ***
