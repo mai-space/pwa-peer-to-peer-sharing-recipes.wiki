@@ -78,6 +78,7 @@
 | #41   | Entwicklungsziele                             | 5               | 14.12.2020  |
 | #54   | (Domain Analysis) - User Profiles - Iteration | 4               | 14.12.2020  |
 | #53   | (Organisation) - Projektrisiken               | 3               | 14.12.2020  |
+| #55   | (Organisation) - Audit Zwei Präsentation      | 2               | 14.12.2020  |
 ***
 
 # Audit 3
