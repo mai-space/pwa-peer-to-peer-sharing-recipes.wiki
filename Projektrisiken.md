@@ -25,5 +25,5 @@
 
 ### Welche Systemrisiken müssen wir abdecken (Interaktion)?
 * Barrierefreiheit
-* etablierte Interaktionspatterns gegebenfalls nutzen
+* etablierte Interaktionspatterns gegebenenfalls nutzen
 * erleichterte Nutzung der Plattform -> Interaktionspatterns und Metaphern
