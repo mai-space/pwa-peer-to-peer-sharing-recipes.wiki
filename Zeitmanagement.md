@@ -74,9 +74,10 @@
 | #51   | (WebDevelopment) - Alleinstellungsmerkmale    | 2               | 14.12.2020  |
 | #33   | (Conceptual Design) - Essential Use Cases     | 5               | 14.12.2020  |
 | #34   | (Conceptual Design) - Concrete Use Cases      | 1               | 14.12.2020  |
-| #46   | (WebDevelopment) - Anwendungslogik PoC        | 6               | 14.12.2020  |
+| #46   | (WebDevelopment) - Anwendungslogik PoC        | 8               | 14.12.2020  |
 | #41   | Entwicklungsziele                             | 5               | 14.12.2020  |
 | #54   | (Domain Analysis) - User Profiles - Iteration | 4               | 14.12.2020  |
+| #53   | (Organisation) - Projektrisiken               | 3               | 14.12.2020  |
 ***
 
 # Audit 3
