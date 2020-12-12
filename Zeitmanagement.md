@@ -63,9 +63,9 @@
 
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
 |-------|-----------------------------------------------|-----------------|-------------|
-| #33   | (Conceptual Design) - Essential Use Cases     | 8               |             |
-| #34   | (Conceptual Design) - Concrete Use Cases      | 6               |             |
-| #54   | (Domain Analysis) - User Profiles - Iteration | 9               |             |
+| #33   | (Conceptual Design) - Essential Use Cases     | 8               | 14.12.2020  |
+| #34   | (Conceptual Design) - Concrete Use Cases      | 6               | 14.12.2020  |
+| #54   | (Domain Analysis) - User Profiles - Iteration | 9               | 14.12.2020  |
 
 ## Joel
 
@@ -76,6 +76,7 @@
 | #34   | (Conceptual Design) - Concrete Use Cases      | 1               | 14.12.2020  |
 | #46   | (WebDevelopment) - Anwendungslogik PoC        | 6               | 14.12.2020  |
 | #41   | Entwicklungsziele                             | 5               | 14.12.2020  |
+| #54   | (Domain Analysis) - User Profiles - Iteration | 4               | 14.12.2020  |
 ***
 
 # Audit 3
