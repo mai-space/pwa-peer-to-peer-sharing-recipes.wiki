@@ -65,7 +65,11 @@
 |-------|-----------------------------------------------|-----------------|-------------|
 | #33   | (Conceptual Design) - Essential Use Cases     | 8               | 14.12.2020  |
 | #34   | (Conceptual Design) - Concrete Use Cases      | 6               | 14.12.2020  |
+| #41   | Entwicklungsziele                             | 2               | 14.12.2020  |
+| #46   | (WebDevelopment) - Anwendungslogik PoC        | 2               | 14.12.2020  |
+| #53   | (Organisation) - Projektrisiken               | 1               | 14.12.2020  |
 | #54   | (Domain Analysis) - User Profiles - Iteration | 9               | 14.12.2020  |
+| #55   | (Organisation) - Audit Zwei Präsentation      | 1               | 14.12.2020  |
 
 ## Joel
 
