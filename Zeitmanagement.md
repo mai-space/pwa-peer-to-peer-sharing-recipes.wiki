@@ -90,7 +90,7 @@
 ## Derya
 | Issue | Aufgabenbezeichnung                              |Time spend (hrs) | Fällig am   |
 |-------|--------------------------------------------------|-----------------|-------------|
-| #58   | (Domain Analysis)(Iteration) - Problemszenarien  | 3               | 11.01.2020  |
+| #58   | (Domain Analysis)(Iteration) - Problemszenarien  | 3               | 11.01.2021  |
 | #     |                                                  |                 |             |
 
 ## Joel
