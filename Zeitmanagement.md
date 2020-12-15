@@ -88,10 +88,10 @@
 # Audit 3
 
 ## Derya
-| Issue | Time spend (hrs) |
-|-------|------------------|
-| #num  | 1-16             |
-| #num  | 1-16             |
+| Issue | Aufgabenbezeichnung                              |Time spend (hrs) | Fällig am   |
+|-------|--------------------------------------------------|-----------------|-------------|
+| #58   | (Domain Analysis)(Iteration) - Problemszenarien  | 3               | 11.01.2020  |
+| #     |                                                  |                 |             |
 
 ## Joel
 | Issue | Time spend (hrs) |
