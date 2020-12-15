@@ -94,8 +94,8 @@
 | #59   | (Domain Analysis)(Iteration) - User Profiles     | 2               | 11.01.2021  |
 
 ## Joel
-| Issue | Time spend (hrs) |
-|-------|------------------|
+| Issue | Aufgabenbezeichnung                              |Time spend (hrs) |Fällig am    |
+|-------|--------------------------------------------------|-----------------|-------------|
 | #59   | (Domain Analysis)(Iteration) - User Profiles     | 6               | 11.01.2021  |
 
 
