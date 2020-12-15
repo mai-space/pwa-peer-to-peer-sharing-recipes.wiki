@@ -91,13 +91,12 @@
 | Issue | Aufgabenbezeichnung                              |Time spend (hrs) | Fällig am   |
 |-------|--------------------------------------------------|-----------------|-------------|
 | #58   | (Domain Analysis)(Iteration) - Problemszenarien  | 5               | 11.01.2021  |
-| #     |                                                  |                 |             |
+| #59   | (Domain Analysis)(Iteration) - User Profiles     | 2               | 11.01.2021  |
 
 ## Joel
 | Issue | Time spend (hrs) |
 |-------|------------------|
-| #num  | 1-16             |
-| #num  | 1-16             |
+| #59   | (Domain Analysis)(Iteration) - User Profiles     | 6               | 11.01.2021  |
 
 
 ***
