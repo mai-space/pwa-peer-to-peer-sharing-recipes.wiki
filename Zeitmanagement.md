@@ -90,7 +90,7 @@
 ## Derya
 | Issue | Aufgabenbezeichnung                              |Time spend (hrs) | Fällig am   |
 |-------|--------------------------------------------------|-----------------|-------------|
-| #58   | (Domain Analysis)(Iteration) - Problemszenarien  | 5               | 11.01.2021  |
+| #58   | (Domain Analysis)(Iteration) - Problemszenarien  | 8               | 11.01.2021  |
 | #59   | (Domain Analysis)(Iteration) - User Profiles     | 4               | 11.01.2021  |
 | #60   | (WebDevelopment) - Systemarchitektur             | 3               | 11.01.2021  |
 
