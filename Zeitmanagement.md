@@ -32,15 +32,16 @@
 ## Derya
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
 |-------|-----------------------------------------------|-----------------|-------------|
-| #26   | Stakeholderanalyse                            | 11               | 30.11.2020  |
-| #28   | User Profiles                                 | 6               | 30.11.2020  |
-| #29   | Problemszenarien                              | 5               | 30.11.2020  |
-| #30   | SWOT Analyse                                  | 6               | 30.11.2020  |
-| #31   | Erfordernisanalyse                            | 4               | 30.11.2020  |
-| #32   | Anforderungenanalyse                          | 5               | 30.11.2020  |
-| #42   | Projektplan                                   | 5               | 30.11.2020  |
-| #41   | Entwicklungsziele                             | 9               | 30.11.2020  |
-| #43   | Anwendungslogik auswählen                     | 3               | 30.11.2020  |
+| #26   | Stakeholderanalyse                            | 13              | 30.11.2020  |
+| #28   | User Profiles                                 | 7               | 30.11.2020  |
+| #29   | Problemszenarien                              | 6               | 30.11.2020  |
+| #30   | SWOT Analyse                                  | 7               | 30.11.2020  |
+| #31   | Erfordernisanalyse                            | 6               | 30.11.2020  |
+| #32   | Anforderungenanalyse                          | 6               | 30.11.2020  |
+| #42   | Projektplan                                   | 7               | 30.11.2020  |
+| #41   | Entwicklungsziele                             | 11              | 30.11.2020  |
+| #43   | Anwendungslogik auswählen                     | 4               | 30.11.2020  |
+| #7    | Domänenmodell überarbeiten                    | 2               | 30.11.2020  |
 | #47   | Präsentation vorbereiten - (Audit 1)          | 8               | 30.11.2020  |
 
 ## Joel
@@ -63,11 +64,11 @@
 
 | Issue | Aufgabenbezeichnung                           |Time spend (hrs) | Fällig am   |
 |-------|-----------------------------------------------|-----------------|-------------|
-| #33   | (Conceptual Design) - Essential Use Cases     | 8               | 14.12.2020  |
-| #34   | (Conceptual Design) - Concrete Use Cases      | 6               | 14.12.2020  |
-| #41   | Entwicklungsziele                             | 2               | 14.12.2020  |
-| #46   | (WebDevelopment) - Anwendungslogik PoC        | 2               | 14.12.2020  |
-| #53   | (Organisation) - Projektrisiken               | 1               | 14.12.2020  |
+| #33   | (Conceptual Design) - Essential Use Cases     | 9               | 14.12.2020  |
+| #34   | (Conceptual Design) - Concrete Use Cases      | 8               | 14.12.2020  |
+| #41   | Entwicklungsziele                             | 3               | 14.12.2020  |
+| #46   | (WebDevelopment) - Anwendungslogik PoC        | 3               | 14.12.2020  |
+| #53   | (Organisation) - Projektrisiken               | 2               | 14.12.2020  |
 | #54   | (Domain Analysis) - User Profiles - Iteration | 9               | 14.12.2020  |
 | #55   | (Organisation) - Audit Zwei Präsentation      | 1               | 14.12.2020  |
 
