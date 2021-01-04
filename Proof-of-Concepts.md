@@ -28,10 +28,24 @@
   * Die Updates müssen manuell installiert werden und der Nutzer auf das Update hingewiesen werden.
 #### Dokumentation
 ##### Welche Exit- und Fail-Kriterien sind eingetroffen
+Good News Everyone.
+Die PWA kann deployed werden. Zunächst gab es Schwierigkeiten den Serivce Worker auf Heroku zum laufen zu bekommen. Nach ein wenig Konfiguration konnte das Problem gelöst werden und die PWA läuft auf Basis von Vue.Js sowohl auf Heroku als auch auf Firebase.
+Warum Firebase? Da wir versuchen den Austausch der Rezepte über Peer to Peer zu lösen brauchen wir keinen klassischen NodeJs Server, uns reichen Cloud Functions. Um über Änderungen an Rezepten benachrichtigt zu werden brauchen wir zusätzlich noch Cloud Messaging (Push Benachrichtigungen) die sich über den Service Worker handlen lassen. Alles bietet Firebase an. Ich hab also für unser Projekt dort meine Zahlungsdaten hinterlegt und wir sind nun in der Lage (Theoretisch) all die angenehmen Lösungen von Firebase zu nutzen.
+Das Deployment auf Firebase war um einiges Reibungsloser als bei Heroku. Einfach über NPM das Package installiert und über die CLI und JSON konfiguriert. VueJs ist mir von der Arbeit her bekannt, daher eine angenehmere Alternative als alles über HTML und CSS und JS selbst zu handeln. Leider hatte Derya ein paar Einstiegsschwierigkeiten, was verständlich ist, da sie Vue oder ähnliche Frameworks bisher nicht kannte. Wir versuchen daher auch sie eher in der Entwicklung der notwendigen Komponenten einzusetzen und mir die Konfiguration und Recherche der Lösungswege zu überlassen.
+##### (Optional:) Welche Gründe gab es für den Misserfolg
+Es kam leider hin und wieder vor das das manuelle leeren des Caches notwendig war, um Updates zu installieren. Der Hintergrund dies bezüglich ist mir noch nicht bekannt.
+***
+## Peer to Peet Kommunikation über WebRTC
+#### Aus welchem Projektrisiko leitet sich der PoC ab?
+#### Was wird wie umgesetzt?
+#### Exit-Kriterien - Erfolgsfall
+#### Fail-Kriterien - Misserfolg
+#### Fallbacks - alternative Lösungsansätze
+#### Dokumentation
+##### Welche Exit- und Fail-Kriterien sind eingetroffen
 ##### (Optional:) Welche Gründe gab es für den Misserfolg
 
 ***
-
 ## Rezeptvorschläge
 #### Aus welchem Projektrisiko leitet sich der PoC ab?
 * unzureichende Nutzung der Plattform
