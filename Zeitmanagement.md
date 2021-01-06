@@ -93,7 +93,7 @@
 |-------|--------------------------------------------------|-----------------|-------------|
 | #58   | (Domain Analysis)(Iteration) - Problemszenarien  | 8               | 11.01.2021  |
 | #59   | (Domain Analysis)(Iteration) - User Profiles     | 4               | 11.01.2021  |
-| #60   | (WebDevelopment) - Systemarchitektur             | 17              | 11.01.2021  |
+| #60   | (WebDevelopment) - Systemarchitektur             | 25              | 11.01.2021  |
 
 
 ## Joel
