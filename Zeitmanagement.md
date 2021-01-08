@@ -100,7 +100,7 @@
 | Issue | Aufgabenbezeichnung                              |Time spend (hrs) |Fällig am    |
 |-------|--------------------------------------------------|-----------------|-------------|
 | #59   | (Domain Analysis)(Iteration) - User Profiles     | 6               | 11.01.2021  |
-| #60   | (WebDevelopment) - Systemarchitektur             | 36              | 11.01.2021  |
+| #60   | (WebDevelopment) - Systemarchitektur             | 42              | 11.01.2021  |
 
 ***
 
