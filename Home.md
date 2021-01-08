@@ -4,10 +4,6 @@ EPWS2020CobanMai </br></br>
 # Traditions- und Kultur Sharing am Beispiel: </br>  Generationsübergreifendes Kochen
 
 ## Was ist unser Problemraum?
-### Domänenmodell des Problemraums
-
-![Domänenmodell Version 7](https://raw.githubusercontent.com/Inf166/EPWS2020CobanMai/main/Artefakte/Dom%C3%A4nenmodell/WS2020_CobanMai_Dom%C3%A4nenmodell_v7.png?token=AJFD3IEYTKXXD7FSJPVOMIS73DDIQ)
-
 ### Problemraum
 Viele traditionelle oder familiäre Rezepte fallen zurzeit immer weiter in Vergessenheit. 
 Das fällt meistens erst dann auf, wenn beim Besuchen der älteren Generation zum Beispiel eine Kaltschale zubereitet bekommt. Die ältere Generation sollte wieder mehr wertgeschätzt und ein wichtiger Teil der familiären Kochkultur werden. </br> Auch wenn das Kochbuch aufgeschlagen und mit den angegebenen Zutaten ein Gericht nachgekocht wird, schmeckt es jedoch noch lange nicht unbedingt so wie es aus der Kindheit bekannt war. Es fehlt der Geheimtipp für den richtigen Geschmack. </br> Ältere Generationen verfügenen über Wissen, das aus der eigenen Kultur und Tradition stammt, zum Beispiel, die Nutzung heimischer Kräuter. </br>
