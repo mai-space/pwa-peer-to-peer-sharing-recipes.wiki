@@ -108,13 +108,12 @@
 # Audit 4
 
 ## Derya
-| Issue | Time spend (hrs) |
-|-------|------------------|
-| #num  | 1-16             |
-| #num  | 1-16             |
+| Issue | Aufgabenbezeichnung                              |Time spend (hrs) |Fällig am    |
+|-------|--------------------------------------------------|-----------------|-------------|
+| #num  |                                                  |                 | 25.01.2020  |
+
 
 ## Joel
-| Issue | Time spend (hrs) |
-|-------|------------------|
-| #num  | 1-16             |
-| #num  | 1-16             |
+| Issue | Aufgabenbezeichnung                              |Time spend (hrs) |Fällig am    |
+|-------|--------------------------------------------------|-----------------|-------------|
+| #68   | (PeerToPeerCom) - Wie wird was gemacht?          | 6               | 25.01.2020  |
