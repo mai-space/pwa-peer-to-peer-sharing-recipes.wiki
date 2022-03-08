@@ -1,4 +1,4 @@
-![Entwicklungsziele Hierarchisiert](https://raw.githubusercontent.com/Inf166/EPWS2020CobanMai/AuditZwei/Artefakte/Entwicklungsziele/WS2020_CobanMai_Entwicklungsziele_v4.png?token=AJFD3IC5CB52ISZMP4XA2M273DCL4)
+![Entwicklungsziele Hierarchisiert](https://raw.githubusercontent.com/Inf166/pwa-peer-to-peer-sharing-recipies/AuditZwei/Artefakte/Entwicklungsziele/WS2020_CobanMai_Entwicklungsziele_v4.png?token=AJFD3IC5CB52ISZMP4XA2M273DCL4)
 # Kultur und Tradition muss mit der Bereitstellung unseres Produkts ein langfristiges Thema unserer Nutzergruppen werden.
 ## Mit der Fertigstellung des Produkts, müssen wir, durch persönliche Bindung, die Kultur erhalten und stärken.
 * Wir müssen zu Beginn des Projekts eine intensive Anforderungsermittlung durchführen und auch während der Entwicklung bis zum Schluss Änderungen der Anforderungen in Betracht ziehen.
