@@ -1,2 +1,2 @@
 
-[Wir haben den Projektplan verschoben](https://github.com/Inf166/EPWS2020CobanMai/blob/AuditVier/Artefakte/Projektplan/)
+[Wir haben den Projektplan verschoben](https://github.com/Inf166/pwa-peer-to-peer-sharing-recipies/blob/AuditVier/Artefakte/Projektplan/)
